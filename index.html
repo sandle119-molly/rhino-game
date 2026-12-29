@@ -322,7 +322,7 @@ svg{display:block}
 .hand{position:absolute;right:24px;top:120px;display:none;align-items:center;gap:6px;pointer-events:none;z-index:3;flex-direction:row-reverse}
 .hand.on{display:flex}
 .hand svg{width:58px;height:58px;transform:rotate(-20deg);animation:tap 1s ease-in-out infinite;filter:drop-shadow(0 4px 0 #0003)}
-.hand span{background:#2a1916;color:#fff;font-weight:900;border-radius:14px;padding:6px 12px;font-size:16px}
+.hand span{display:none!important;background:#2a1916;color:#fff;font-weight:900;border-radius:14px;padding:6px 12px;font-size:16px}
 @keyframes tap{50%{transform:rotate(-20deg) translate(-6px,8px) scale(.92)}}
 .kp{font-size:18px;font-weight:900;margin:2px 0 6px;color:var(--ink)}
 .fb details{font-size:16px;color:#4a3733}
@@ -354,6 +354,7 @@ svg{display:block}
 .bchs svg{width:56px;height:56px;flex:none}.bchs i{margin-left:auto;font-style:normal;font-size:1.4em;font-variant-numeric:tabular-nums}
 .bfoot{margin:auto 0 0;text-align:center;opacity:.85;font-size:clamp(14px,1.5vw,20px)}
 #scene.hzm{background:#2a1916}
+@media(min-width:821px){#stage:has(#scene.hzm){grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}#stage:has(#scene.hzm) .qn{font-size:13px}#stage:has(#scene.hzm) .read{padding:4px 10px;font-size:14px}}
 #scene.hzm .bub,#scene.hzm .who,#scene.hzm .say,#scene.hzm .bg{display:none}
 .hz{position:absolute;inset:0;width:100%;height:100%;display:none;cursor:crosshair;touch-action:manipulation}
 #scene.hzm .hz{display:block}
@@ -725,7 +726,7 @@ fire:`<rect width="600" height="400" fill="#ffe9cc"/><rect y="300" width="600" h
 <rect x="398" y="276" width="14" height="16" rx="2" fill="#e53b2c"/><rect x="400" y="270" width="10" height="6" fill="#bfc6cc"/><path d="M405 270c-4 -5-3-9 0-12 3 3 4 7 0 12Z" fill="#ffb02e"/>
 <circle cx="374" cy="286" r="6" fill="#ffd34d"/><rect x="420" y="282" width="22" height="10" rx="3" fill="#6cc04a"/><circle cx="424" cy="293" r="3" fill="#333"/><circle cx="438" cy="293" r="3" fill="#333"/>
 <rect x="480" y="90" width="92" height="228" rx="4" fill="#a86c43"/><rect x="490" y="102" width="72" height="90" rx="3" fill="#bb7d51"/><rect x="490" y="204" width="72" height="104" rx="3" fill="#bb7d51"/><circle cx="556" cy="212" r="6" fill="#f2b632"/>
-<rect x="470" y="268" width="62" height="50" fill="#c9925a" stroke="#9c6b3c" stroke-width="2"/><path d="M501 268v50" stroke="#e6c48e" stroke-width="6"/><rect x="520" y="238" width="54" height="80" fill="#d6a06a" stroke="#9c6b3c" stroke-width="2"/><path d="M547 238v80" stroke="#f0d8a8" stroke-width="6"/><rect x="484" y="230" width="44" height="38" fill="#b88552" stroke="#8a5a30" stroke-width="2"/>`,
+<rect x="470" y="268" width="62" height="50" fill="#f3dba4" stroke="#b08a4a" stroke-width="2"/><path d="M501 268v50" stroke="#c9a15e" stroke-width="7"/><path d="M478 300l10-8 10 8M488 292v14" stroke="#c0392b" stroke-width="2.5" fill="none"/><rect x="520" y="238" width="54" height="80" fill="#f7e6bd" stroke="#b08a4a" stroke-width="2"/><path d="M547 238v80" stroke="#c9a15e" stroke-width="7"/><rect x="528" y="290" width="16" height="10" fill="#fff" stroke="#b08a4a"/><rect x="484" y="230" width="44" height="38" fill="#ead09a" stroke="#b08a4a" stroke-width="2"/><path d="M484 249h44" stroke="#c9a15e" stroke-width="6"/>`,
 ems:`<rect width="600" height="400" fill="#cfeeff"/><circle cx="520" cy="60" r="34" fill="#ffe27a"/><path d="M0 190q150-30 300 0t300 0V310H0Z" fill="#9fd88a"/><rect y="310" width="600" height="90" fill="#6b6f78"/><path d="M0 356h600" stroke="#fff" stroke-width="5" stroke-dasharray="34 26"/><rect y="304" width="600" height="8" fill="#c9cdd2"/>
 <rect x="76" y="40" width="12" height="262" fill="#8a7a6a"/><path d="M50 60h64" stroke="#8a7a6a" stroke-width="8"/><path d="M110 60c40 60 40 160 36 218" stroke="#2a2a2a" stroke-width="4" fill="none"/><path d="M114 60c90 10 200 0 486 6" stroke="#2a2a2a" stroke-width="3" fill="none"/>
 <path d="M146 278l-10-10M146 278l12-12M146 278l-14 4M146 278l14 6" stroke="#ffd400" stroke-width="3" stroke-linecap="round"/><circle cx="146" cy="278" r="6" fill="#fff36b"/>
@@ -746,7 +747,7 @@ alarm:`<rect width="600" height="400" fill="#e4f4f2"/><rect x="0" y="340" width=
 <path d="M320 340l80-60h60l80-60h60" stroke="#9aa6aa" stroke-width="16" fill="none"/><path d="M306 400V340h94v-60h60v-60h80v-60h60" fill="#c5cfd3"/>
 <path d="M320 100l60 18v204l-60-6Z" fill="#c0392b"/><rect x="320" y="100" width="6" height="216" fill="#8e2a1f"/><path d="M330 114l40 12v20l-40-11Z" fill="#fff"/><text x="349" y="136" font-size="11" font-weight="900" fill="#c0392b" font-family="sans-serif" transform="rotate(16 349 130)">防火門</text><circle cx="368" cy="226" r="5" fill="#eee"/>
 <path d="M366 322l24 0-24-14Z" fill="#f2c94c" stroke="#b38b12" stroke-width="2"/>
-<rect x="452" y="270" width="44" height="40" fill="#c9925a" stroke="#9c6b3c" stroke-width="2"/><rect x="476" y="244" width="40" height="30" fill="#d6a06a" stroke="#9c6b3c" stroke-width="2"/><path d="M500 300l26-36 8 6-20 30" fill="#6e6e6e"/><rect x="494" y="296" width="44" height="14" rx="4" fill="#8a5a35"/><path d="M500 310v14M532 310v14" stroke="#6e4520" stroke-width="5"/>
+<rect x="452" y="270" width="44" height="40" fill="#f3dba4" stroke="#b08a4a" stroke-width="2"/><path d="M474 270v40" stroke="#c9a15e" stroke-width="6"/><rect x="476" y="244" width="40" height="30" fill="#f7e6bd" stroke="#b08a4a" stroke-width="2"/><path d="M476 259h40" stroke="#c9a15e" stroke-width="5"/><path d="M500 300l26-36 8 6-20 30" fill="#6e6e6e"/><rect x="494" y="296" width="44" height="14" rx="4" fill="#8a5a35"/><path d="M500 310v14M532 310v14" stroke="#6e4520" stroke-width="5"/>
 <circle cx="530" cy="206" r="12" fill="none" stroke="#333" stroke-width="5"/><circle cx="584" cy="206" r="12" fill="none" stroke="#333" stroke-width="5"/><path d="M530 206l18-26h22l14 26M548 180l-6-14h14" stroke="#2f80ed" stroke-width="6" fill="none" stroke-linejoin="round"/><rect x="552" y="182" width="22" height="12" rx="3" fill="#2f80ed"/>
 <path d="M562 194c10 10 20 10 28-20" stroke="#333" stroke-width="2.5" fill="none"/><rect x="584" y="160" width="12" height="16" rx="2" fill="#fff" stroke="#999"/><path d="M548 168l6-8 6 8-6 8Z" fill="#ffd400"/>`,
 co:`<rect width="600" height="400" fill="#f3efe8"/><rect y="330" width="600" height="70" fill="#c9b79c"/>
@@ -881,7 +882,7 @@ function pick(btn){
  if(k===0){
   R.done=1;const g=R.tries?1:2;R.stars+=g;R.res[R.i]=g;if(!R.tries){R.first++;R.streak++}else R.streak=0;
   if(!s.got)s.pieces=Math.min(5,s.pieces+1);save();
-  btn.classList.add('ok');document.querySelectorAll('.op:not(.ok)').forEach(b=>b.classList.add('no'));
+  btn.classList.add('ok');document.querySelectorAll('.op:not(.ok)').forEach(b=>b.classList.add('no'));$('qn').textContent=tr('qn',{i:R.i+1,s:R.stars});
   $('fb').className='fb good on';$('fb').innerHTML=`<strong>${tr(g===2?'good2':'good1')}</strong>${fbBody(Q)}`;
   $('next').textContent=tr(R.i<4?'next':'seeCard');$('next').classList.add('on');
   mini();sfx('ok');done(Q,R.tries?'訂正答對':'一次答對');
@@ -942,7 +943,7 @@ $('wcert').onclick=openCert;$('acert').onclick=()=>{$('dlg').close();openCert()}
 const nextOn=()=>{$('next').textContent=tr(R.i<4?'next':'seeCard');$('next').classList.add('on')};
 function okQ(Q){
  R.done=1;const g=R.tries?1:2;R.stars+=g;R.res[R.i]=g;if(!R.tries){R.first++;R.streak++}else R.streak=0;
- const s=st(R.c,R.l);if(!s.got)s.pieces=Math.min(5,s.pieces+1);save();
+ const s=st(R.c,R.l);if(!s.got)s.pieces=Math.min(5,s.pieces+1);save();$('qn').textContent=tr('qn',{i:R.i+1,s:R.stars});
  $('fb').className='fb good on';$('fb').innerHTML=`<strong>${tr(g===2?'good2':'good1')}</strong>${fbBody(Q)}`;
  nextOn();mini();sfx('ok');done(Q,R.tries?'訂正答對':'一次答對');
  say(0,!R.tries&&R.streak>=3&&R.streak<=4?SAYS[LANG].streak[R.streak-3]:pickOne(R.tries?SAYS[LANG].fix:SAYS[LANG].first));
